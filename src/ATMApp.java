@@ -59,23 +59,24 @@ public class ATMApp {
                 case 2:
                     System.out.print("Ne kadar yatıracaksınız? ");
 
-                    int eskiBakiye = bakiye;
+                    int eskiBakiyeYatir = bakiye;
                     int yatirilacakPara = sc.nextInt();
                     bakiye = paraYatir(yatirilacakPara, bakiye);
-                    if (eskiBakiye != bakiye) {
+                    if (eskiBakiyeYatir != bakiye) {
                         System.out.println(yatirilacakPara + " TL Başarıyla Yatırıldı.");
                     }
                     bakiyeGoster(bakiye);
                     break;
 
                 case 3:
+                    int eskiBakiyeCek=bakiye;
                     System.out.print("Ne kadar çekeceksiniz? ");
-                    eskiBakiye = bakiye;
+                    eskiBakiyeCek = bakiye;
                     int cekilecekPara = sc.nextInt();
 
                     bakiye = paraCek(cekilecekPara, bakiye);
 
-                    if (eskiBakiye != bakiye) {
+                    if (eskiBakiyeCek != bakiye) {
                         System.out.println(cekilecekPara + " Tl Başarıyla Çekildi.");
                     }
                     bakiyeGoster(bakiye);
